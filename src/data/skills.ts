@@ -12,8 +12,8 @@ export const skillCategories: SkillCategory[] = [
   {
     title: 'Frontend Development',
     skills: [
-      { name: 'Angular / AngularJS', percentage: 90 },
-      { name: 'Vue.js / React', percentage: 88 },
+      { name: 'Vue 2 & 3', percentage: 92 },
+      { name: 'Angular / React', percentage: 88 },
       { name: 'TypeScript / JavaScript', percentage: 92 },
       { name: 'HTML / CSS / SCSS', percentage: 95 },
     ],
@@ -21,19 +21,30 @@ export const skillCategories: SkillCategory[] = [
   {
     title: 'Backend Development',
     skills: [
-      { name: 'C# / ASP.NET', percentage: 90 },
+      { name: 'C# / .NET & ASP.NET', percentage: 90 },
+      { name: 'Entity Framework', percentage: 88 },
       { name: 'Node.js', percentage: 82 },
-      { name: 'Python', percentage: 75 },
-      { name: 'OAuth 2.0 / IAM', percentage: 85 },
+      { name: 'Python / Java', percentage: 75 },
+      { name: 'SSO / OAuth 2.0 / IAM', percentage: 85 },
     ],
   },
   {
-    title: 'Database & Cloud',
+    title: 'Data, Testing & DevOps',
     skills: [
       { name: 'MSSQL / MySQL', percentage: 88 },
-      { name: 'Azure DevOps', percentage: 85 },
+      { name: 'Playwright / Karma', percentage: 85 },
+      { name: 'Azure DevOps Pipelines', percentage: 85 },
       { name: 'AWS (EC2, VPC)', percentage: 80 },
       { name: 'Git / CI/CD', percentage: 90 },
+    ],
+  },
+  {
+    title: 'AI Engineering',
+    skills: [
+      { name: 'Claude Code / Codex', percentage: 92 },
+      { name: 'AI-Assisted & Autonomous Development', percentage: 90 },
+      { name: 'MCP Servers', percentage: 88 },
+      { name: 'GitHub Copilot', percentage: 85 },
     ],
   },
 ];

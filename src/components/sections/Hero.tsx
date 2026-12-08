@@ -19,9 +19,10 @@ export function Hero({ onHover }: HeroProps) {
           <span className="gradient">Chris Jennings.</span> Software Engineer.
         </h1>
         <p className="hero-description">
-          Passionate software developer with 5+ years experience in fast-paced agile environments.
-          Specializing in Vue.js, Angular, .NET, and cloud architecture.
-          Keen interest in AI, cryptography, security and web development.
+          Senior Software Engineer at Xerox, leading the design and delivery of features for an
+          enterprise document management platform used by businesses across the UK and Ireland.
+          Full-stack across Vue, .NET and SQL Server, with deep experience modernising large
+          legacy codebases. Keen interest in AI engineering, cryptography and security.
         </p>
         <div className="hero-cta">
           <a
