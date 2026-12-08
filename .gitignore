@@ -135,5 +135,9 @@ dist
 !.yarn/versions
 
 # Vite logs files
+# Build output of vite.config.ts (emitted by tsc -b); not source
+vite.config.js
+vite.config.d.ts
+
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
